@@ -35,7 +35,7 @@ Scan ERP is a purpose-built ERP for **CMT (Cut-Make-Trim) garment manufacturing 
 - 💰 [Pricing](https://scanerp.pro/pricing.html)
 - 🧮 [Free piece-rate calculator](https://scanerp.pro/tools/piece-rate-calculator.html)
 - 📊 [Free SMV/SAM calculator](https://scanerp.pro/blog/sam-smv-calculation-garment-industry.html)
-- 📱 WhatsApp: +977-9863618347
+- 📱 WhatsApp: +977-9714649903
 
 ## 📦 Open Source NPM Packages
 
@@ -56,7 +56,7 @@ npm install garment-smv-calculator garment-piece-rate garment-bundle-id
 ## 📞 Contact
 
 - Website: [scanerp.pro](https://scanerp.pro/)
-- WhatsApp: [+977-9863618347](https://wa.me/9779863618347)
+- WhatsApp: [+977-9714649903](https://wa.me/9779714649903)
 - GitHub: [@drmcoder](https://github.com/drmcoder)
 - Demo request: [scanerp.pro/#contact](https://scanerp.pro/#contact)
 

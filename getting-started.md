@@ -39,7 +39,7 @@ $5 per machine per month or $0.01 per finished piece, whichever is lower. Every 
 ## 30-Day Free Trial
 
 1. Visit [scanerp.pro](https://scanerp.pro/)
-2. Click "Free Demo" or message us on [WhatsApp +977-9863618347](https://wa.me/9779863618347)
+2. Click "Free Demo" or message us on [WhatsApp +977-9714649903](https://wa.me/9779714649903)
 3. We set up your factory in 2-4 weeks
 4. Full feature access during trial — no credit card
 

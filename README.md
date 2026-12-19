@@ -152,7 +152,7 @@ $5 per machine per month or $0.01 per finished piece, whichever is lower. Every 
 ## Contact
 
 - 🌐 [scanerp.pro](https://scanerp.pro/)
-- 📱 WhatsApp: +977-9863618347
+- 📱 WhatsApp: +977-9714649903
 - 💬 [Free Demo](https://scanerp.pro/#contact)
 
 ## Founder Background
