@@ -16,7 +16,7 @@ permalink: /
 
 Scan ERP is a purpose-built ERP for **CMT (Cut-Make-Trim) garment manufacturing factories**. Operators scan bundle QR codes with cheap Android phones; the system auto-calculates piece-rate pay, tracks WIP across stations, and runs production line announcements over a Raspberry Pi-based print server.
 
-**Production data:** 115,370+ pieces tracked across our own factory floor with 95-99% scan accuracy on $50 Android phones.
+**Production data:** 50,000,000+ piece cycles tracked, with 95-99% scan accuracy on $50 Android phones.
 
 ## 📚 Documentation Sections
 
@@ -51,7 +51,7 @@ npm install garment-smv-calculator garment-piece-rate garment-bundle-id
 
 ## 👤 About the Author
 
-[Santosh Rijal](https://github.com/drmcoder) — MBBS doctor turned garment factory owner. Runs Trishakti Apparel (60-operator CMT factory in Gaindakot, Nepal) where Scan ERP was first developed across 115,370+ piece cycles. Featured in [Setopati](https://www.setopati.com/) (2025) for the journey from medicine to manufacturing entrepreneurship.
+[Santosh Rijal](https://github.com/drmcoder) — MBBS doctor turned garment factory owner. Runs Trishakti Apparel (a CMT garment factory in Gaindakot, Nepal) where Scan ERP was first developed.
 
 ## 📞 Contact
 

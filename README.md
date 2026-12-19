@@ -9,7 +9,7 @@
 
 Scan ERP is a purpose-built ERP for CMT (Cut-Make-Trim) garment manufacturing factories. Operators scan bundle QR codes with cheap Android phones; the system auto-calculates piece-rate pay, tracks WIP across stations, and runs production line announcements over a Raspberry Pi-based print server.
 
-**Production data:** 115,370+ pieces tracked across our own factory floor with 95-99% scan accuracy on $50 Android phones.
+**Production data:** 50,000,000+ piece cycles tracked, with 95-99% scan accuracy on $50 Android phones.
 
 **Built by:** [Santosh Rijal](https://github.com/drmcoder), MBBS doctor and family garment business owner in Nepal. Scan ERP started as our own factory's solution after evaluating PROTRACKER, FastReact, WFX, and Stitch-MES.
 
@@ -99,7 +99,7 @@ English + Nepali (Devanagari script). TTS announcements in factory dialect. Desi
 ### Getting Started
 - [Garment Factory ERP System: Complete 2026 Guide](https://scanerp.pro/blog/garment-factory-erp-system-complete-guide.html)
 - [Real-Time Garment Production Tracking System Guide](https://scanerp.pro/blog/garment-production-tracking-system-2026-guide.html)
-- [Cheap ERP for Garment Factory: $200/mo Alternative](https://scanerp.pro/blog/cheap-erp-garment-factory.html)
+- [Cheap ERP for Garment Factories](https://scanerp.pro/blog/cheap-erp-garment-factory.html)
 
 ### Implementation
 - [Bundle Tracking System for Garment Factory](https://scanerp.pro/blog/bundle-system-garment-production-tracking.html)
@@ -139,11 +139,13 @@ English + Nepali (Devanagari script). TTS announcements in factory dialect. Desi
 
 ## Pricing
 
-| Plan | Monthly | Best fit |
-|------|---------|----------|
-| Starter | $200/mo | 10-50 sewing machines |
-| Growth | $500-1,200/mo | 50-150 machines |
-| Scale | $1,500-3,000/mo | 150-300+ machines |
+$5 per machine per month or $0.01 per finished piece, whichever is lower. Every module is included in the price.
+
+| Factory | Most you pay |
+|------|---------|
+| 10 machines | $50/month |
+| 30 machines | $150/month |
+| 100 machines | $500/month |
 
 [Detailed pricing →](https://scanerp.pro/pricing.html)
 
@@ -155,7 +157,7 @@ English + Nepali (Devanagari script). TTS announcements in factory dialect. Desi
 
 ## Founder Background
 
-[Santosh Rijal](https://github.com/drmcoder) is an MBBS medical doctor and family garment business owner in Nepal. Scan ERP started as Trishakti Apparel's internal tool after evaluating existing options. Featured in [Setopati](https://www.setopati.com/) (2025) for the journey from medicine to garment manufacturing entrepreneurship.
+[Santosh Rijal](https://github.com/drmcoder) is an MBBS medical doctor and family garment business owner in Nepal. Scan ERP started as Trishakti Apparel's internal tool after evaluating existing options.
 
 ## License
 

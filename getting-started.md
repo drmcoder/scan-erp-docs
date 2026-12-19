@@ -26,11 +26,13 @@ Scan ERP is purpose-built for **CMT (Cut-Make-Trim) garment factories with 10-30
 
 ## Pricing
 
-| Plan | Monthly | Best fit |
-|------|---------|----------|
-| Starter | $200/mo | 10-50 sewing machines |
-| Growth | $500-1,200/mo | 50-150 machines |
-| Scale | $1,500-3,000/mo | 150-300+ machines |
+$5 per machine per month or $0.01 per finished piece, whichever is lower. Every module is included in the price.
+
+| Factory | Most you pay |
+|------|---------|
+| 10 machines | $50/month |
+| 30 machines | $150/month |
+| 100 machines | $500/month |
 
 [Detailed pricing →](https://scanerp.pro/pricing.html)
 
